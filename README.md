@@ -6,12 +6,12 @@ A suite of agent skills for [noticed](https://noticed.so) — a personal network
 
 These skills call the noticed MCP. Connect it to your client before you install the skills, or they will not have anything to talk to.
 
-Go to **[noticed.so/onboarding](https://www.noticed.so/onboarding)** and pick your client — Claude, Claude Code, Cursor, Gemini CLI / Antigravity, ChatGPT, or anything else that speaks MCP. The MCP server itself lives at [noticedso/cli](https://github.com/noticedso/cli) if you want to run it locally.
+Go to **[noticed.so/onboarding](https://www.noticed.so/onboarding)** and pick your client — Claude, Claude Code, Cursor, Gemini CLI / Antigravity, ChatGPT, or anything else that speaks MCP. The MCP server itself lives at [asknoticed/cli](https://github.com/asknoticed/cli) if you want to run it locally.
 
 ## install (Claude Code)
 
 ```
-/plugin marketplace add noticedso/skills
+/plugin marketplace add asknoticed/skills
 /plugin install noticed-skills@noticed-skills
 ```
 
@@ -20,12 +20,12 @@ Go to **[noticed.so/onboarding](https://www.noticed.so/onboarding)** and pick yo
 Requires a Pro, Max, Team, or Enterprise plan with code execution enabled (Settings → Capabilities).
 
 1. Open **Customize → Plugins** and click **+ → Add marketplace**.
-2. Sync from this GitHub repo: `noticedso/skills`.
+2. Sync from this GitHub repo: `asknoticed/skills`.
 3. From the synced marketplace, install **Networking Assistant**. All skills land in one shot.
 
 ## install (ChatGPT / Codex)
 
-Add `noticedso/skills` as a plugin marketplace, then install **Networking Assistant**. The plugin keeps the capabilities together; do not upload them one by one.
+Add `asknoticed/skills` as a plugin marketplace, then install **Networking Assistant**. The plugin keeps the capabilities together; do not upload them one by one.
 
 ## the skills
 
